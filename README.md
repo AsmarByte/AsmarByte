@@ -41,12 +41,12 @@ My work connects four layers that are often treated separately: **telemetry coll
 
 | Case file | Defensive value |
 | --- | --- |
-| **[Corelia Blue Team Internship](https://github.com/AsmarByte/corelia-blue-team-internship)** | Sanitized international-internship case studies covering an integrated Wazuh, TheHive, Cortex, MISP, and Suricata workflow plus secure VMware ESXi infrastructure. |
-| **[Container Vulnerability Scanner](https://github.com/AsmarByte/container-vuln-scanner)** | Trivy scanning orchestrated through FastAPI and workers, persisted in PostgreSQL, and presented in a React dashboard; includes Docker, Kubernetes, migrations, and tests. |
-| **[Firewall Policy Compiler](https://github.com/AsmarByte/firewall-policy-compiler-lab)** | Compiles YAML security intent into iptables/nftables controls and validates behavior inside isolated zones with auditing, NAT, DMZ, VPN, and rollback scenarios. |
-| **[VANET DDoS Defense](https://github.com/AsmarByte/vanet-ddos-defense-lab)** | SUMO/ns-3 research prototype for layered DDoS detection, mitigation, and traffic rerouting with reproducible simulation assets. |
-| **[CipherChain](https://github.com/AsmarByte/Digital_V3)** | Educational digital-evidence workflow built around hashing, role-based access, metadata extraction, audit records, and explicit chain-of-custody handling. |
-| **[Zero-Trust LAN](https://github.com/AsmarByte/zero-trust-lan-lab)** | Cisco Packet Tracer case study applying VLAN segmentation, ACLs, port security, and least-privilege network paths. |
+| **[Corelia Blue Team Internship](../corelia-blue-team-internship)** | Sanitized international-internship case studies covering an integrated Wazuh, TheHive, Cortex, MISP, and Suricata workflow plus secure VMware ESXi infrastructure. |
+| **[Container Vulnerability Scanner](../container-vuln-scanner)** | Trivy scanning orchestrated through FastAPI and workers, persisted in PostgreSQL, and presented in a React dashboard; includes Docker, Kubernetes, migrations, and tests. |
+| **[Firewall Policy Compiler](../firewall-policy-compiler-lab)** | Compiles YAML security intent into iptables/nftables controls and validates behavior inside isolated zones with auditing, NAT, DMZ, VPN, and rollback scenarios. |
+| **[VANET DDoS Defense](../vanet-ddos-defense-lab)** | SUMO/ns-3 research prototype for layered DDoS detection, mitigation, and traffic rerouting with reproducible simulation assets. |
+| **[CipherChain](../Digital_V3)** | Educational digital-evidence workflow built around hashing, role-based access, metadata extraction, audit records, and explicit chain-of-custody handling. |
+| **[Zero-Trust LAN](../zero-trust-lan-lab)** | Cisco Packet Tracer case study applying VLAN segmentation, ACLs, port security, and least-privilege network paths. |
 
 ## Field record
 
@@ -58,7 +58,7 @@ My work connects four layers that are often treated separately: **telemetry coll
 
 At **Corelia**, I translated Blue Team concepts into documented lab work: SOC tool integration, alert-to-case workflows, threat-intelligence enrichment, network monitoring, and VMware ESXi infrastructure security.
 
-[Open the sanitized case studies →](https://github.com/AsmarByte/corelia-blue-team-internship)
+[Open the sanitized case studies →](../corelia-blue-team-internship)
 
 </td>
 <td width="50%" valign="top">
@@ -67,7 +67,7 @@ At **Corelia**, I translated Blue Team concepts into documented lab work: SOC to
 
 I prefer small systems with visible trust boundaries, reproducible setup, useful tests, and honest documentation. Public evidence is synthetic, lab-generated, or sanitized before publication.
 
-[Explore the project portfolio →](https://github.com/AsmarByte?tab=repositories)
+[Explore the project portfolio →](../?tab=repositories)
 
 </td>
 </tr>
