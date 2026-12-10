@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmed Elasmar selected security portfolio</title>
+  <desc id="desc">Six project cards spanning SOC operations, DevSecOps, policy engineering, security research, digital forensics, and network defense.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081827"/>
+      <stop offset="1" stop-color="#07111e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="518" rx="24" fill="#050d18" stroke="#163451"/>
+  <text x="45" y="42" fill="#e6f4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">DEFENSE PORTFOLIO</text>
+  <text x="1155" y="40" text-anchor="end" fill="#52708b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="1.8">FIELDWORK · ENGINEERING · RESEARCH</text>
+  <rect x="45" y="55" width="1110" height="2" fill="url(#edge)" opacity=".8"/>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(45 82)">
+      <rect width="350" height="180" rx="16" fill="url(#panel)" stroke="#16446a"/>
+      <rect width="6" height="180" rx="3" fill="#38bdf8"/>
+      <text x="28" y="32" fill="#38bdf8" font-size="10" letter-spacing="1.6">INTERNATIONAL INTERNSHIP</text>
+      <text x="28" y="65" fill="#f1f8ff" font-size="20" font-weight="700">Corelia Blue Team</text>
+      <text x="28" y="91" fill="#8aa7bd" font-size="13">Integrated SOC + ESXi security labs</text>
+      <path d="M28 116H320" stroke="#17344d"/>
+      <text x="28" y="143" fill="#bae6fd" font-size="12">Wazuh · TheHive · Cortex · MISP</text>
+      <text x="28" y="164" fill="#6f8ca4" font-size="11">case studies / monitoring / infrastructure</text>
+    </g>
+
+    <g transform="translate(425 82)">
+      <rect width="350" height="180" rx="16" fill="url(#panel)" stroke="#16446a"/>
+      <rect width="6" height="180" rx="3" fill="#2563eb"/>
+      <text x="28" y="32" fill="#60a5fa" font-size="10" letter-spacing="1.6">DEVSECOPS ENGINEERING</text>
+      <text x="28" y="65" fill="#f1f8ff" font-size="20" font-weight="700">Container Scanner</text>
+      <text x="28" y="91" fill="#8aa7bd" font-size="13">From image scan to analyst-ready findings</text>
+      <path d="M28 116H320" stroke="#17344d"/>
+      <text x="28" y="143" fill="#bfdbfe" font-size="12">Trivy · FastAPI · PostgreSQL · React</text>
+      <text x="28" y="164" fill="#6f8ca4" font-size="11">workers / Docker / Kubernetes / tests</text>
+    </g>
+
+    <g transform="translate(805 82)">
+      <rect width="350" height="180" rx="16" fill="url(#panel)" stroke="#16446a"/>
+      <rect width="6" height="180" rx="3" fill="#38bdf8"/>
+      <text x="28" y="32" fill="#38bdf8" font-size="10" letter-spacing="1.6">POLICY ENGINEERING</text>
+      <text x="28" y="65" fill="#f1f8ff" font-size="20" font-weight="700">Firewall Compiler</text>
+      <text x="28" y="91" fill="#8aa7bd" font-size="13">Security intent translated into controls</text>
+      <path d="M28 116H320" stroke="#17344d"/>
+      <text x="28" y="143" fill="#bae6fd" font-size="12">YAML · iptables · nftables · Docker</text>
+      <text x="28" y="164" fill="#6f8ca4" font-size="11">audit / NAT / DMZ / VPN / rollback</text>
+    </g>
+
+    <g transform="translate(45 292)">
+      <rect width="350" height="180" rx="16" fill="url(#panel)" stroke="#16446a"/>
+      <rect width="6" height="180" rx="3" fill="#2563eb"/>
+      <text x="28" y="32" fill="#60a5fa" font-size="10" letter-spacing="1.6">SECURITY RESEARCH</text>
+      <text x="28" y="65" fill="#f1f8ff" font-size="20" font-weight="700">VANET DDoS Defense</text>
+      <text x="28" y="91" fill="#8aa7bd" font-size="13">Layered detection and traffic rerouting</text>
+      <path d="M28 116H320" stroke="#17344d"/>
+      <text x="28" y="143" fill="#bfdbfe" font-size="12">SUMO · ns-3 · simulation · mitigation</text>
+      <text x="28" y="164" fill="#6f8ca4" font-size="11">IEEE-linked reproducible prototype</text>
+    </g>
+
+    <g transform="translate(425 292)">
+      <rect width="350" height="180" rx="16" fill="url(#panel)" stroke="#16446a"/>
+      <rect width="6" height="180" rx="3" fill="#38bdf8"/>
+      <text x="28" y="32" fill="#38bdf8" font-size="10" letter-spacing="1.6">DIGITAL FORENSICS</text>
+      <text x="28" y="65" fill="#f1f8ff" font-size="20" font-weight="700">CipherChain</text>
+      <text x="28" y="91" fill="#8aa7bd" font-size="13">Evidence integrity and accountable handling</text>
+      <path d="M28 116H320" stroke="#17344d"/>
+      <text x="28" y="143" fill="#bae6fd" font-size="12">hashing · RBAC · metadata · audit</text>
+      <text x="28" y="164" fill="#6f8ca4" font-size="11">chain of custody / workflow prototype</text>
+    </g>
+
+    <g transform="translate(805 292)">
+      <rect width="350" height="180" rx="16" fill="url(#panel)" stroke="#16446a"/>
+      <rect width="6" height="180" rx="3" fill="#2563eb"/>
+      <text x="28" y="32" fill="#60a5fa" font-size="10" letter-spacing="1.6">NETWORK DEFENSE</text>
+      <text x="28" y="65" fill="#f1f8ff" font-size="20" font-weight="700">Zero-Trust LAN</text>
+      <text x="28" y="91" fill="#8aa7bd" font-size="13">Least-privilege paths in a segmented LAN</text>
+      <path d="M28 116H320" stroke="#17344d"/>
+      <text x="28" y="143" fill="#bfdbfe" font-size="12">VLAN · ACL · port security · Cisco</text>
+      <text x="28" y="164" fill="#6f8ca4" font-size="11">Packet Tracer / enterprise case study</text>
+    </g>
+  </g>
+</svg>
