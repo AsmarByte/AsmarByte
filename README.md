@@ -28,22 +28,22 @@ My work connects four layers that are often treated separately: **telemetry coll
 
 ## Selected work
 
-### [Corelia Blue Team Internship](https://github.com/Ahmed-Elasmar/corelia-blue-team-internship)
+### [Corelia Blue Team Internship](https://github.com/AsmarByte/corelia-blue-team-internship)
 Sanitized case studies from an international cybersecurity internship: an integrated SOC monitoring workflow using **Wazuh, TheHive, Cortex, MISP, and Suricata**, plus a secure **VMware ESXi** infrastructure lab.
 
-### [Container Vulnerability Scanner](https://github.com/Ahmed-Elasmar/container-vuln-scanner)
+### [Container Vulnerability Scanner](https://github.com/AsmarByte/container-vuln-scanner)
 A practical DevSecOps platform that orchestrates **Trivy** scans through a **FastAPI** service and worker, persists findings in **PostgreSQL**, and presents results in a focused **React** dashboard. Includes Docker Compose, Kubernetes manifests, migrations, and tests.
 
-### [Firewall Policy Compiler Lab](https://github.com/Ahmed-Elasmar/firewall-policy-compiler-lab)
+### [Firewall Policy Compiler Lab](https://github.com/AsmarByte/firewall-policy-compiler-lab)
 A policy-as-code lab that compiles YAML security intent into **iptables/nftables** controls, audits rule quality, and validates behavior inside isolated Docker zones with NAT, DMZ, rollback, and VPN scenarios.
 
-### [VANET DDoS Defense Lab](https://github.com/Ahmed-Elasmar/vanet-ddos-defense-lab)
+### [VANET DDoS Defense Lab](https://github.com/AsmarByte/vanet-ddos-defense-lab)
 A research prototype combining **SUMO and ns-3** to study layered DDoS detection, mitigation, and traffic rerouting in vehicular networks. The repository includes simulation code, scenarios, documentation, and citation metadata.
 
-### [CipherChain — Digital Evidence Workflow](https://github.com/Ahmed-Elasmar/Digital_V3)
+### [CipherChain — Digital Evidence Workflow](https://github.com/AsmarByte/Digital_V3)
 An educational evidence-management prototype built around cryptographic hashing, role-based access, metadata extraction, audit records, and explicit chain-of-custody handling.
 
-### [Zero-Trust-Inspired LAN Lab](https://github.com/Ahmed-Elasmar/zero-trust-lan-lab)
+### [Zero-Trust-Inspired LAN Lab](https://github.com/AsmarByte/zero-trust-lan-lab)
 A Cisco Packet Tracer case study applying VLAN segmentation, ACLs, port security, and least-privilege network paths to a small enterprise topology.
 
 ## Research
